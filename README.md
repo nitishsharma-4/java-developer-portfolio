@@ -16,15 +16,14 @@ The site has no build step or runtime dependencies. Google Fonts are loaded remo
 
 ## Personal details to update
 
-Before sharing the site, replace the clearly marked placeholders in `index.html`:
+Before sharing the site:
 
 - `your-email@example.com` with your professional email address. The email button uses a `mailto:` link.
-- GitHub and LinkedIn profile placeholders with your real profile URLs and link labels.
 - Add the Banking Management System repository link once it exists. The project is correctly identified as in development until then.
-- If you have a resume to offer, add it as `assets/resume.pdf` and add a download link to the page. No resume file was supplied.
+- Place your resume PDF at `assets/resume.pdf`; the hero's **Download Resume** link downloads that path. No PDF is currently present in this workspace, and none was generated.
 - Once the final public URL is known, add an `og:url` metadata tag with that URL.
 
-No employment dates, graduation year, certifications, live deployment, or repository URL have been assumed.
+GitHub and LinkedIn links point to the supplied profiles. No employment dates, graduation year, certifications, live deployment, or project repository URL have been assumed.
 
 ## Deploy with GitHub Pages
 
